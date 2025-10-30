@@ -17,6 +17,6 @@ public class MessageKeys {
     public static final String INSERT_CATEGORY_FAILED = "Create category failed";
     public static final String WRONG_PHONE_PASSWORD = "Wrong phone or password";
     public static final String ROLE_DOES_NOT_EXISTS = "Role not exist";
-
+    public static final String DELETE_REVIEWOFUSER_SUCCESSFULLY = "Delete ReviewOfUser success";
 
 }
